@@ -1,1 +1,1 @@
-DR custom sidebar 
+DR custom sidebar
